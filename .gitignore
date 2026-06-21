@@ -1,0 +1,23 @@
+# Binary
+myapp
+
+# Build output
+*.exe
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Environment
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Deployment Script
+deployment.sh 
